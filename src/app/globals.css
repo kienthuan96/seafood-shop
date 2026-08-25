@@ -10,13 +10,16 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-}
+  --font-script: var(--font-pacifico);
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-brand-navy-dark: #06121f;
+  --color-brand-navy: #0b1b2b;
+  --color-brand-band: #0d2030;
+  --color-brand-rust: #c04338;
+  --color-brand-rust-bright: #e2231a;
+  --color-brand-gold: #d9b667;
+  --color-brand-cream: #f4efe5;
+  --color-brand-slate: #333845;
 }
 
 body {
